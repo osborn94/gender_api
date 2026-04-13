@@ -23,12 +23,12 @@ GET /api/classify?name={name}
 {
   "status": "success",
   "data": {
-    "name": "john",
-    "gender": "male",
-    "probability": 0.99,
-    "sample_size": 1234,
-    "is_confident": true,
-    "processed_at": "2026-04-01T12:00:00Z"
+     "name": "osborn",
+      "gender": "male",
+      "probability": 0.99,
+      "sample_size": 862,
+      "is_confident": true,
+      "processed_at": "2026-04-13T22:53:19.085Z"
   }
 }
 ```
@@ -94,7 +94,7 @@ node server.js
 ```
 
 4. **Test locally**
-http://localhost:3000/api/classify?name=janet
+http://localhost:3000/api/classify?name=osborn
 
 ## Deployment
 This project is deployed using **Railway**.
